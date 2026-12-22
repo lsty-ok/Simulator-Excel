@@ -1,0 +1,6 @@
+{
+  "name": "OFFICE LIFE — Excel Career Simulator",
+  "description": "Belajar Excel. Rasakan Dunia Kerja. Bangun Kariermu. Game simulasi pekerjaan kantor dan simulator Microsoft Excel interaktif di PT Maju Bersama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
